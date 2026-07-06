@@ -6,7 +6,7 @@ export const PORTFOLIO_DATA = {
     title: 'MERN Stack & React Native Developer',
     tagline: 'Building Web & Mobile Apps.',
     email: 'atiqu555@gmail.com',
-    linkedin: 'https://www.linkedin.com/in/atiq-ur-rehman-692559176/',
+    linkedin: 'https://www.linkedin.com/',
     github: 'https://github.com/atiqurrehman123',
     upwork: 'https://www.upwork.com/freelancers/atiqu3',
     summary:
