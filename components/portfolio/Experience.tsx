@@ -81,7 +81,7 @@ export const Experience: React.FC = () => {
         <SectionHeader
           number={experienceSection.number}
           title={experienceSection.title}
-          id={experienceSection.id}
+          id={`${experienceSection.id}-heading`}
         />
 
         <div className="relative mt-10">

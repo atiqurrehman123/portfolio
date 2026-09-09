@@ -9,6 +9,9 @@ import { Hero } from './Hero';
 import { Navigation } from './Navigation';
 import { Projects } from './Projects';
 import Skills from './Skills';
+import { Testimonials } from './Testimonials';
+import { ContactForm } from './ContactForm';
+import { WhatsAppFloatingButton } from './WhatsAppButton';
 
 export const PortfolioApp: React.FC = () => {
   const { hero, sections, footer } = PORTFOLIO_DATA;
@@ -23,11 +26,14 @@ export const PortfolioApp: React.FC = () => {
       <Navigation />
       {/* <FixedAvatar /> */}
       <BackToTopButton />
+      <WhatsAppFloatingButton />
       <main>
         {hero.visible && <Hero />}
         {sections.projects.visible && <Projects />}
         {sections.experience.visible && <Experience />}
         {sections.skills.visible && <Skills />}
+        {sections.testimonials.visible && <Testimonials />}
+        {sections.contact.visible && <ContactForm />}
       </main>
       {footer.visible && <Footer />}
     </motion.div>

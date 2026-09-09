@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
   title: "Atiq Rehman | MERN Stack & React Native Developer",
   description:
-    "Portfolio of Atiq Rehman — MERN Stack & React Native developer building scalable full-stack web apps and cross-platform mobile apps with MongoDB, Express, React, Node.js, Next.js, and React Native.",
+    "Portfolio of Atiq Rehman   MERN Stack & React Native developer building scalable full-stack web apps and cross-platform mobile apps with MongoDB, Express, React, Node.js, Next.js, and React Native.",
   openGraph: {
     title: "Atiq Rehman | MERN Stack & React Native Developer",
     description:

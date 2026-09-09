@@ -9,6 +9,11 @@ export const PORTFOLIO_DATA = {
     linkedin: 'https://www.linkedin.com/in/atiq-ur-rehman-692559176/',
     github: 'https://github.com/atiqurrehman123',
     upwork: 'https://www.upwork.com/freelancers/atiqu3',
+    fiverr: 'https://www.fiverr.com/atiq_ur_rehman6',
+    // International format, digits only (no +, spaces or dashes) for wa.me links.
+    whatsapp: '923165244023',
+    whatsappMessage:
+      "Hi Atiq, I saw your portfolio and I'd like to discuss a project.",
     summary:
       'I have 6+ years of experience building full-stack applications with the MERN stack (MongoDB, Express, React, Node.js) and Next.js, plus cross-platform mobile apps with React Native. From RESTful APIs and scalable backends to pixel-perfect, performant UIs on web and mobile, I deliver end-to-end products that work flawlessly across every device.',
     avatarUrl: '/profile-photo.png',
@@ -26,11 +31,27 @@ export const PORTFOLIO_DATA = {
       { name: 'Experience', href: '#experience' },
       { name: 'Projects', href: '#projects' },
       { name: 'Skills', href: '#skills' },
-      { name: 'Contact', href: '#contact' },
+      { name: 'Testimonials', href: '#testimonials' },
+      { name: 'Contact', href: '#contact-form' },
     ],
   },
   hero: {
     visible: true,
+    // Outcome-led headline. Clients buy results, not job titles.
+    headline: 'I build web & mobile apps that',
+    rotatingWords: [
+      'ship on time.',
+      'scale to thousands.',
+      'convert visitors.',
+      'just work.',
+    ],
+    subheadline:
+      'Full-stack MERN & React Native developer with 6+ years shipping production apps   from REST APIs and scalable backends to polished UIs on web and mobile.',
+    trustBadges: [
+      '100% Job Success on Upwork',
+      '5.0 average rating',
+      'Trusted by 15+ clients worldwide',
+    ],
     exploreProjectsButton: {
       text: 'Explore Projects',
       href: '#projects',
@@ -59,6 +80,18 @@ export const PORTFOLIO_DATA = {
       number: '04',
       title: 'Core Technical Expertise',
     },
+    testimonials: {
+      visible: true,
+      id: 'testimonials',
+      number: '05',
+      title: 'What Clients Say',
+    },
+    contact: {
+      visible: true,
+      id: 'contact-form',
+      number: '06',
+      title: "Let's Talk About Your Project",
+    },
   },
   footer: {
     visible: true,
@@ -66,7 +99,7 @@ export const PORTFOLIO_DATA = {
     label: '05. Ready to Connect?',
     title: "Let's Build Something Great.",
     description:
-      "I'm available for full-stack MERN and React Native projects — from building scalable APIs and backends to shipping cross-platform web and mobile apps. Whether you have a specific opportunity or a complex technical problem to solve, I'm available for a discussion.",
+      "I'm available for full-stack MERN and React Native projects   from building scalable APIs and backends to shipping cross-platform web and mobile apps. Whether you have a specific opportunity or a complex technical problem to solve, I'm available for a discussion.",
     ctaLabel: 'Schedule a Call',
     ctaHref: 'https://calendly.com/atiqu555/30min',
   },
@@ -145,11 +178,43 @@ export const PORTFOLIO_DATA = {
   ],
   projects: [
     {
+      name: 'Botsmith',
+      category: 'AI / No-Code',
+      icon: 'Cpu',
+      description:
+        'A no-code AI Chatbot Builder where anyone can create, customize, and publish a branded AI support bot in minutes. Start from ready-made templates (Support, Sales, HR) or a blank bot, design its personality with a system prompt, tone and creativity (temperature) controls, and build a knowledge base by uploading documents that get chunked & embedded (a simulated RAG pipeline). Chat replies stream in word-by-word like a real LLM. Brand every pixel   custom colors, avatar, launcher icon and per-bot light/dark themes   then share via a public chat link, iframe, or copy-paste widget snippet. Includes analytics & transcripts (conversations, resolution rate, top questions) and a confetti "You\'re live!" celebration on publish. The AI is simulated on the frontend for the demo but is architected to plug straight into a real RAG backend.',
+      tags: [
+        'Next.js 16',
+        'React 19',
+        'TypeScript',
+        'Tailwind v4',
+        'Zustand',
+        'Framer Motion',
+        'Recharts',
+        'AI Chatbot',
+        'No-Code',
+      ],
+      link: 'https://ai-chatbot-builder-three.vercel.app/',
+      images: [
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882710/CHT2_in71hz.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882711/CHT6_kssful.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882711/CHT4_bm33bx.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882711/CHT3_kxvjio.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882711/CHT5_x1dtld.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882711/CHT7_udajxm.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882711/CHT8_cvmwm0.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882711/CHT_p9w8l9.png',
+      ],
+      videos: [
+        'https://res.cloudinary.com/chat-app-work/video/upload/v1788882729/video-56315783-a6ef8ae8a0b36373eb5d865009fa6883_ylcboo.mp4',
+      ],
+    },
+    {
       name: 'Rent A Property',
       category: 'Real Estate',
       icon: 'Monitor',
       description:
-        'A full Property Finder-style real estate platform with a MERN backend. Map-based property search & filters (buy/rent/commercial), community & developer profile pages with reviews, off-plan/new project listings, and role-based accounts (home seekers, agents, admins) each with a tailored dashboard. Agents manage listings, leads, transactions and saved-search alerts; admins oversee the platform. Includes built-in tools — mortgage calculator, rent-vs-buy calculator, and commute estimator — plus saved favorites, market history, a blog for SEO, and secure auth with email verification & password reset.',
+        'A full Property Finder-style real estate platform with a MERN backend. Map-based property search & filters (buy/rent/commercial), community & developer profile pages with reviews, off-plan/new project listings, and role-based accounts (home seekers, agents, admins) each with a tailored dashboard. Agents manage listings, leads, transactions and saved-search alerts; admins oversee the platform. Includes built-in tools   mortgage calculator, rent-vs-buy calculator, and commute estimator   plus saved favorites, market history, a blog for SEO, and secure auth with email verification & password reset.',
       tags: [
         'Next.js 16',
         'React 19',
@@ -214,7 +279,7 @@ export const PORTFOLIO_DATA = {
       category: 'Company Website',
       icon: 'Monitor',
       description:
-        'A modern, content-driven website for a luxury beauty & hair salon. A polished, fully responsive homepage showcase with an immersive 3D animated hero (floating orbs & mouse parallax), interactive 3D tilt service cards, animated stat counters, an auto-advancing testimonials carousel, an editorial gallery mosaic, and a light/dark luxury theme. Fully accessible and SEO-ready (sitemap, robots, JSON-LD), statically exported to deploy anywhere — 100% frontend with content powered by a single JSON file.',
+        'A modern, content-driven website for a luxury beauty & hair salon. A polished, fully responsive homepage showcase with an immersive 3D animated hero (floating orbs & mouse parallax), interactive 3D tilt service cards, animated stat counters, an auto-advancing testimonials carousel, an editorial gallery mosaic, and a light/dark luxury theme. Fully accessible and SEO-ready (sitemap, robots, JSON-LD), statically exported to deploy anywhere   100% frontend with content powered by a single JSON file.',
       tags: [
         'Next.js 16',
         'TypeScript',
@@ -537,4 +602,123 @@ export const PORTFOLIO_DATA = {
       videos: [],
     },
   ],
+  /*
+   * Real client reviews. Quotes are verbatim.
+   *   Upwork: https://www.upwork.com/freelancers/atiqu3
+   *   Fiverr: https://www.fiverr.com/atiq_ur_rehman6
+   *
+   * `badges` are the "Endorsed by client" skill tags Upwork shows on a job.
+   * The first Upwork quote is truncated on the public profile behind a
+   * "See more" link   open the full review and paste the complete text here.
+   */
+  testimonials: [
+    {
+      quote:
+        'Working with Atiq ur Rehman on our Next.js dashboard was an excellent experience. The project was delivered with clean, well-structured code and a strong focus on performance and scalability.',
+      name: 'Upwork Client',
+      role: 'Dashboard UI · Next.js, TypeScript, Tailwind',
+      rating: 5,
+      project: 'Dashboard UI',
+      source: 'Upwork',
+      badges: [
+        'Clear Communicator',
+        'Reliable',
+        'Detail Oriented',
+        'Committed to Quality',
+        'Collaborative',
+      ],
+    },
+    {
+      quote:
+        'Built the admin panel for our SaaS AI crypto analysis platform. A two-month engagement delivered end to end.',
+      name: 'Upwork Client',
+      role: 'SaaS AI Crypto Analysis · React',
+      rating: 5,
+      project: 'SaaS Admin Panel',
+      source: 'Upwork',
+      badges: ['Committed to Quality'],
+    },
+    {
+      quote:
+        'He works really fast and does a good job. He was able to help me when I run into some trouble. I will work again with him :D',
+      name: 'claudiagodo',
+      role: 'Chile',
+      rating: 5,
+      project: 'Coding Lessons',
+      source: 'Fiverr',
+      badges: [],
+    },
+    {
+      quote: 'Amazing like always, always a pleasure to work with.',
+      name: 'jamesogunsanwo',
+      role: 'United Kingdom',
+      rating: 5,
+      project: 'Ongoing collaboration',
+      source: 'Fiverr',
+      badges: [],
+    },
+    {
+      quote: 'Good english, and can host long tutoring sessions.',
+      name: 'tms512',
+      role: 'Saudi Arabia',
+      rating: 5,
+      project: 'Coding Lessons',
+      source: 'Fiverr',
+      badges: [],
+    },
+    {
+      quote: 'Great! Knowledgable teacher!',
+      name: 'maryanm',
+      role: 'United Kingdom',
+      rating: 5,
+      project: 'Coding Lessons',
+      source: 'Fiverr',
+      badges: [],
+    },
+  ],
+  contact: {
+    /*
+     * TO ACTIVATE THE FORM:
+     *   1. Sign up free at https://formspree.io and create a new form.
+     *   2. Formspree gives you an endpoint like https://formspree.io/f/abcdwxyz
+     *   3. Paste ONLY the ID part (abcdwxyz) below.
+     *
+     * While this is empty the form still renders, but shows a friendly notice
+     * and falls back to a mailto: link instead of submitting.
+     */
+    formspreeId: '',
+    heading: 'Tell me what you are building',
+    description:
+      "Share a few details and I'll reply with how I'd approach it, a rough timeline, and a ballpark cost   usually within a few hours. No obligation.",
+    budgetOptions: [
+      'Not sure yet',
+      'Under $1,000',
+      '$1,000 – $5,000',
+      '$5,000 – $15,000',
+      '$15,000+',
+    ],
+    responseNote: 'I read every message personally and reply within 24 hours.',
+  },
+  leaveReview: {
+    /*
+     * Reviews submitted here are emailed to you for approval   they are NOT
+     * published automatically. Publishing straight to the page would let
+     * anyone post anything under your name.
+     *
+     * Reuses contact.formspreeId by default. To send reviews to a separate
+     * Formspree form instead, put that form's ID here.
+     */
+    formspreeId: '',
+    heading: 'Worked with me before?',
+    description:
+      'If we have worked together, a short review means a lot   and helps the next client know what to expect. I read every one before it goes on the site.',
+    ratingLabels: [
+      'Poor',
+      'Fair',
+      'Good',
+      'Great',
+      'Excellent',
+    ],
+  },
+
 } as const

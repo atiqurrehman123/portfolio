@@ -72,7 +72,7 @@ const Skills: React.FC = () => {
         <SectionHeader
           number={sections.skills.number}
           title={sections.skills.title}
-          id={sections.skills.id}
+          id={`${sections.skills.id}-heading`}
         />
 
         <motion.div

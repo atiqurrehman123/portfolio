@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { Github, Linkedin, Mail, Globe } from "lucide-react";
 import { PORTFOLIO_DATA } from "./data";
+import { WhatsAppIcon, buildWhatsAppUrl } from "./WhatsAppButton";
 
 export const Footer: React.FC = () => {
   const { personalInfo, footer } = PORTFOLIO_DATA;
@@ -34,6 +35,11 @@ export const Footer: React.FC = () => {
       href: `mailto:${personalInfo.email}`,
       label: "Email",
       Icon: Mail,
+    },
+    personalInfo.whatsapp && {
+      href: buildWhatsAppUrl(),
+      label: "WhatsApp",
+      Icon: WhatsAppIcon,
     },
     personalInfo.linkedin && {
       href: personalInfo.linkedin,

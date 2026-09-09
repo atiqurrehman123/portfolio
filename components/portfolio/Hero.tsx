@@ -3,7 +3,9 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { PORTFOLIO_DATA } from "./data";
-import { Mail } from "lucide-react";
+import { Check, Mail } from "lucide-react";
+import { RotatingWords } from "./RotatingWords";
+import { WhatsAppIcon, buildWhatsAppUrl } from "./WhatsAppButton";
 
 export const Hero: React.FC = () => {
   const { personalInfo, hero, sections } = PORTFOLIO_DATA;
@@ -36,8 +38,8 @@ export const Hero: React.FC = () => {
       />
 
       <div className="max-w-7xl w-full mx-auto z-10 grid lg:grid-cols-[1.1fr_0.9fr] gap-12 lg:gap-10 items-center">
-        {/* Left column — content */}
-        <div className="space-y-7 text-center lg:text-left order-2 lg:order-1">
+        {/* Left column   content */}
+        <div className="space-y-6 text-center lg:text-left order-2 lg:order-1">
         <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
@@ -48,48 +50,58 @@ export const Hero: React.FC = () => {
           Available for freelance &amp; full-time work
         </motion.div>
 
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.1, ease: "easeOut" }}
-          className="text-[var(--accent-2)] font-mono text-lg sm:text-xl"
-        >
-          {personalInfo.intro}
-        </motion.p>
-
+        {/* Outcome-led headline with rotating benefit */}
         <motion.h1
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.15, ease: "easeOut" }}
-          className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tighter leading-snug text-[var(--foreground)]"
+          transition={{ duration: 0.7, delay: 0.1, ease: "easeOut" }}
+          className="text-4xl sm:text-5xl lg:text-[3.4rem] font-black tracking-tighter leading-[1.12] text-[var(--foreground)]"
         >
-          <span className="gradient-text block mb-2">{personalInfo.title}</span>
-          <span className="block sm:inline text-[var(--foreground)]/90">
-            {personalInfo.tagline}
+          <span className="block">{hero.headline}</span>
+          <span className="gradient-text block min-h-[1.25em]">
+            <RotatingWords words={hero.rotatingWords} />
           </span>
         </motion.h1>
 
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.3, ease: "easeOut" }}
-          className="hero-summary max-w-xl text-lg leading-relaxed mx-auto lg:mx-0"
+          transition={{ duration: 0.6, delay: 0.25, ease: "easeOut" }}
+          className="hero-summary max-w-xl text-base sm:text-lg leading-relaxed mx-auto lg:mx-0"
         >
-          {personalInfo.summary}
+          {hero.subheadline}
         </motion.p>
+
+        {/* Trust badges   social proof above the fold */}
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.35, ease: "easeOut" }}
+          className="flex flex-wrap items-center gap-x-5 gap-y-2 justify-center lg:justify-start"
+        >
+          {hero.trustBadges.map((badge) => (
+            <span
+              key={badge}
+              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[var(--foreground)]/60"
+            >
+              <Check size={15} className="text-emerald-500" />
+              {badge}
+            </span>
+          ))}
+        </motion.div>
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.4, ease: "easeOut" }}
-          className="flex flex-wrap gap-5 pt-8 justify-center md:justify-start"
+          transition={{ duration: 0.6, delay: 0.45, ease: "easeOut" }}
+          className="flex flex-wrap gap-4 pt-4 justify-center lg:justify-start"
         >
           {sections.projects.visible && (
             <motion.a
               href={hero.exploreProjectsButton.href}
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
-              className="btn-gradient px-8 py-3 rounded-xl font-bold"
+              className="btn-gradient px-8 py-3.5 rounded-xl font-bold"
             >
               {hero.exploreProjectsButton.text}
             </motion.a>
@@ -100,9 +112,19 @@ export const Hero: React.FC = () => {
             rel="noopener noreferrer"
             whileHover={{ scale: 1.05, y: -2 }}
             whileTap={{ scale: 0.95 }}
-            className="glass border border-[var(--border-subtle)] text-[var(--foreground)] px-8 py-3 rounded-xl font-medium hover:border-cyan-400/60 transition-colors flex items-center gap-2"
+            className="glass border border-[var(--border-subtle)] text-[var(--foreground)] px-8 py-3.5 rounded-xl font-medium hover:border-cyan-400/60 transition-colors flex items-center gap-2"
           >
             <Mail size={20} /> {hero.contactButton.text}
+          </motion.a>
+          <motion.a
+            href={buildWhatsAppUrl()}
+            target="_blank"
+            rel="noopener noreferrer"
+            whileHover={{ scale: 1.05, y: -2 }}
+            whileTap={{ scale: 0.95 }}
+            className="flex items-center gap-2 rounded-xl border border-[#25D366] bg-[#25D366]/10 px-8 py-3.5 font-semibold text-[#128C7E] transition-colors hover:bg-[#25D366] hover:text-white dark:text-[#25D366] dark:hover:text-white"
+          >
+            <WhatsAppIcon size={19} /> WhatsApp
           </motion.a>
         </motion.div>
 
@@ -110,8 +132,8 @@ export const Hero: React.FC = () => {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.5, ease: "easeOut" }}
-          className="flex flex-wrap gap-x-10 gap-y-5 pt-10 justify-center md:justify-start"
+          transition={{ duration: 0.6, delay: 0.55, ease: "easeOut" }}
+          className="flex flex-wrap gap-x-10 gap-y-5 pt-8 justify-center lg:justify-start"
         >
           {personalInfo.stats?.map((stat) => (
             <div key={stat.label} className="text-center lg:text-left">
@@ -126,7 +148,7 @@ export const Hero: React.FC = () => {
         </motion.div>
         </div>
 
-        {/* Right column — profile photo */}
+        {/* Right column   profile photo */}
         <motion.div
           initial={{ opacity: 0, scale: 0.9, x: 40 }}
           animate={{ opacity: 1, scale: 1, x: 0 }}
@@ -164,40 +186,6 @@ export const Hero: React.FC = () => {
               />
             </div>
 
-            {/* Floating tech badges */}
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: [0, -8, 0] }}
-              transition={{
-                opacity: { delay: 1, duration: 0.5 },
-                y: { delay: 1, duration: 4, repeat: Infinity, ease: "easeInOut" },
-              }}
-              className="glass absolute -left-2 sm:-left-6 top-10 rounded-2xl px-4 py-2 text-sm font-semibold shadow-xl"
-            >
-              ⚛️ React Native
-            </motion.div>
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: [0, 8, 0] }}
-              transition={{
-                opacity: { delay: 1.3, duration: 0.5 },
-                y: { delay: 1.3, duration: 4.5, repeat: Infinity, ease: "easeInOut" },
-              }}
-              className="glass absolute -right-2 sm:-right-6 bottom-16 rounded-2xl px-4 py-2 text-sm font-semibold shadow-xl"
-            >
-              🟢 MERN Stack
-            </motion.div>
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: [0, -6, 0] }}
-              transition={{
-                opacity: { delay: 1.6, duration: 0.5 },
-                y: { delay: 1.6, duration: 5, repeat: Infinity, ease: "easeInOut" },
-              }}
-              className="glass absolute right-4 -bottom-3 rounded-2xl px-4 py-2 text-sm font-semibold shadow-xl"
-            >
-              ▲ Next.js
-            </motion.div>
           </div>
         </motion.div>
       </div>
