@@ -17,7 +17,7 @@
     "type": "git",
     "url": "https://github.com/atiqurrehman123/portfolio"
   },
-  "homepage": "https://atiqurrehman123.github.io/portfolio",
+  "homepage": "https://github.com/atiqurrehman123/portfolio",
   "bugs": {
     "url": "https://github.com/atiqurrehman123/portfolio/issues"
   },
@@ -35,9 +35,8 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "framer-motion": "^12.23.25",
-    "lucide-react": "^0.469.0",
     "next": "^16.0.7",
+    "next-themes": "^0.4.6",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
