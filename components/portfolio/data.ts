@@ -3,10 +3,10 @@ export const PORTFOLIO_DATA = {
     name: 'Atiq Rehman',
     intro: "Hello, I'm Atiq Rehman, a",
     resumeUrl: '/atiqCv.pdf',
-    title: 'MERN Stack & React Native Developer',
+    title: 'Senior MERN Stack Engineer',
     tagline: 'Building Web & Mobile Apps.',
     email: 'atiqu555@gmail.com',
-    linkedin: 'https://www.linkedin.com/',
+    linkedin: 'https://www.linkedin.com/in/atiq-ur-rehman-692559176',
     github: 'https://github.com/atiqurrehman123',
     upwork: 'https://www.upwork.com/freelancers/atiqu3',
     fiverr: 'https://www.fiverr.com/atiq_ur_rehman6',
@@ -15,80 +15,85 @@ export const PORTFOLIO_DATA = {
     whatsappMessage:
       "Hi Atiq, I saw your portfolio and I'd like to discuss a project.",
     summary:
-      'I have 6+ years of experience building full-stack applications with the MERN stack (MongoDB, Express, React, Node.js) and Next.js, plus cross-platform mobile apps with React Native. From RESTful APIs and scalable backends to pixel-perfect, performant UIs on web and mobile, I deliver end-to-end products that work flawlessly across every device.',
-    avatarUrl: '/profile-photo.png',
+      'Senior MERN Stack Engineer with 6+ years of experience building full-stack web apps with MongoDB, Express, React, Node.js and Next.js.',
+    avatarUrl: '/profile-photo.jpg',
+    location: 'Islamabad, PK',
+    availability: 'Open to new projects',
+    // Short lines for the hero facts row.
+    focus: 'SaaS platforms, dashboards and AI products',
+    stackSummary: 'React · Next.js · Node.js · MongoDB',
     stats: [
-      { value: '5+', label: 'Years Experience' },
-      { value: '30+', label: 'Projects Delivered' },
-      { value: '15+', label: 'Happy Clients' },
-      { value: '100%', label: 'Job Success' },
+      { value: '6+', label: 'Years experience' },
+      { value: '15+', label: 'Clients worldwide' },
+      { value: '100%', label: 'Job Success on Upwork' },
     ],
   },
   navigation: {
     logo: '<AR />',
     links: [
-      { name: 'About', href: '#about' },
-      { name: 'Experience', href: '#experience' },
-      { name: 'Projects', href: '#projects' },
-      { name: 'Skills', href: '#skills' },
-      { name: 'Testimonials', href: '#testimonials' },
-      { name: 'Contact', href: '#contact-form' },
+      { name: 'Work', href: '/#work' },
+      { name: 'Experience', href: '/#experience' },
+      { name: 'About', href: '/#about' },
     ],
   },
   hero: {
     visible: true,
-    // Outcome-led headline. Clients buy results, not job titles.
-    headline: 'I build web & mobile apps that',
-    rotatingWords: [
-      'ship on time.',
-      'scale to thousands.',
-      'convert visitors.',
-      'just work.',
-    ],
+    headline: 'I build fast, reliable MERN web apps with React, Next.js & Node.js.',
+    // Shown in italic serif, in the accent colour.
+    headlineAccent: 'fast, reliable',
     subheadline:
-      'Full-stack MERN & React Native developer with 6+ years shipping production apps   from REST APIs and scalable backends to polished UIs on web and mobile.',
-    trustBadges: [
-      '100% Job Success on Upwork',
-      '5.0 average rating',
-      'Trusted by 15+ clients worldwide',
-    ],
+      'Senior MERN Stack Engineer with 6+ years of experience. I currently build echo9.ai, an AI dubbing platform, and have delivered full-stack apps for 15+ clients.',
     exploreProjectsButton: {
-      text: 'Explore Projects',
-      href: '#projects',
+      text: 'Selected work',
+      href: '#work',
     },
     contactButton: {
-      text: 'Contact Me',
-      href: 'https://calendly.com/atiqu555/30min',
+      text: 'Contact me',
+      href: '#contact',
     },
   },
   sections: {
     projects: {
       visible: true,
-      id: 'projects',
+      id: 'work',
       number: '02',
-      title: 'Key Projects Showcase',
+      title: 'Selected work',
+      accent: 'work',
     },
     experience: {
       visible: true,
       id: 'experience',
       number: '03',
-      title: 'Professional Experience',
+      title: "Where I've worked",
+      accent: 'worked',
+    },
+    about: {
+      visible: true,
+      id: 'about',
+      label: 'About',
+      intro: "I've spent 6+ years turning ideas into working web products.",
+      accent: 'working',
+      paragraphs: [
+        "Today I'm a Senior Software Engineer at Veyn AI, where I build echo9.ai, an AI dubbing platform. I also review code, mentor junior developers and help plan sprints.",
+        'Since 2021 I have freelanced on Upwork, delivering MERN apps for 15+ clients: SaaS platforms, admin dashboards, booking, e-commerce, real estate and healthcare. I own the architecture, from MongoDB schemas and secure REST APIs to Docker and CI/CD.',
+      ],
+      photoCaption: 'Atiq Rehman, Islamabad',
     },
     skills: {
       visible: true,
       id: 'skills',
       number: '04',
-      title: 'Core Technical Expertise',
+      title: 'Skills',
     },
     testimonials: {
       visible: true,
       id: 'testimonials',
       number: '05',
-      title: 'What Clients Say',
+      title: 'What clients say',
     },
     contact: {
       visible: true,
-      id: 'contact-form',
+      id: 'contact',
       number: '06',
       title: "Let's Talk About Your Project",
     },
@@ -96,125 +101,187 @@ export const PORTFOLIO_DATA = {
   footer: {
     visible: true,
     id: 'contact',
-    label: '05. Ready to Connect?',
-    title: "Let's Build Something Great.",
+    label: 'Ready to connect?',
+    title: "Let's build something great.",
+    accent: 'great',
     description:
-      "I'm available for full-stack MERN and React Native projects   from building scalable APIs and backends to shipping cross-platform web and mobile apps. Whether you have a specific opportunity or a complex technical problem to solve, I'm available for a discussion.",
-    ctaLabel: 'Schedule a Call',
+      "Have a project or a role in mind? Book a quick call or send me a message.",
+    ctaLabel: 'Schedule a 30-min call',
     ctaHref: 'https://calendly.com/atiqu555/30min',
   },
-  skills: [
-    { name: 'React Native', icon: 'Smartphone', color: 'text-cyan-500' },
-    { name: 'Expo', icon: 'Smartphone', color: 'text-violet-500' },
-    { name: 'ReactJS', icon: 'Code', color: 'text-blue-400' },
-    { name: 'Next.js', icon: 'Zap', color: 'text-pink-500' },
-    { name: 'Node.js', icon: 'Server', color: 'text-green-500' },
-    { name: 'Express.js', icon: 'Server', color: 'text-gray-500' },
-    { name: 'MongoDB', icon: 'Database', color: 'text-green-400' },
-    { name: 'Mongoose', icon: 'Database', color: 'text-red-400' },
-    { name: 'TypeScript', icon: 'Type', color: 'text-blue-500' },
-    { name: 'JavaScript (ES6+)', icon: 'ScrollText', color: 'text-yellow-500' },
-    { name: 'Redux Toolkit', icon: 'Box', color: 'text-purple-400' },
-    { name: 'Tailwind CSS', icon: 'LayoutGrid', color: 'text-cyan-500' },
-    { name: 'REST & GraphQL APIs', icon: 'Link', color: 'text-pink-400' },
-    { name: 'JWT Auth', icon: 'Key', color: 'text-amber-500' },
-    { name: 'PostgreSQL', icon: 'Database', color: 'text-sky-400' },
-    { name: 'Prisma', icon: 'Database', color: 'text-gray-500' },
-    { name: 'Docker', icon: 'Box', color: 'text-blue-500' },
-    { name: 'Git', icon: 'GitBranch', color: 'text-orange-600' },
+  // Matches the Technical Skills section of the CV.
+  skillGroups: [
+    {
+      name: 'Frontend',
+      items: ['React.js', 'Next.js', 'TypeScript', 'Redux Toolkit', 'Tailwind CSS', 'Material-UI'],
+    },
+    {
+      name: 'Backend',
+      items: ['Node.js', 'Express.js', 'NestJS', 'REST APIs', 'JWT Auth & RBAC'],
+    },
+    {
+      name: 'Databases',
+      items: ['MongoDB (schema design, indexing, aggregation)', 'PostgreSQL', 'Supabase', 'Prisma'],
+    },
+    {
+      name: 'DevOps & Cloud',
+      items: ['Docker', 'CI/CD pipelines', 'AWS Lambda & API Gateway', 'Vercel', 'Git'],
+    },
   ],
+  // Kept in sync with public/atiqCv.pdf. Update both together.
   experience: [
     {
-      company: 'Simplicity Technologies',
-      role: 'Senior MERN & React Native Developer',
-      period: '06/2024 - Present',
+      company: 'Veyn AI',
+      summary: 'Building echo9.ai, an AI dubbing and subtitle platform, with React, Next.js and TypeScript.',
+      role: 'Senior Software Engineer',
+      period: 'Aug 2024 - Present',
       location: 'Islamabad, PAK',
       achievements: [
-        'Led the launch of Dubbing Video Editor, improving user experience and project visibility.',
-        'Enhanced user engagement via PTCL Audio Portal by ensuring seamless feature integration.',
-        'Developed reusable React components for the Lab Patient Management System, reducing load times.',
+        'Build echo9.ai, an AI voice dubbing and subtitle platform for creators and businesses, with React.js, Next.js and TypeScript.',
+        'Engineered millisecond-precise audio-video synchronization so dubbed audio and subtitles stay aligned with the source video.',
+        'Integrated idiom-aware, culturally accurate translation into the dubbing workflow.',
+        'Review code and mentor junior developers, and plan sprints, flagging technical risks early to keep delivery on track.',
+        'Troubleshoot production issues and lead root-cause analysis to keep the platform stable.',
       ],
     },
     {
-      company: 'Code Hub System (UK Based)',
-      role: 'Senior Full-Stack Developer (MERN)',
-      period: '08/2023 - 07/2024',
-      location: 'Islamabad, PAK',
+      company: 'Upwork',
+      summary: 'MERN apps for 15+ clients worldwide, with a 100% Job Success Score.',
+      role: 'Freelance Full-Stack Developer',
+      period: 'Jan 2021 - Present',
+      location: 'Remote',
       achievements: [
-        'Developed the IReport multi-tenant blog application, enabling user content management across all tenants.',
-        'Built an AI Chat integrated with IReport, capable of generating responses in PDF/DOC formats.',
-        'Created the Sphere management system to streamline organizational efficiency.',
+        'Delivered MERN applications for 15+ global clients with a 100% Job Success Score.',
+        'Owned architecture decisions for APIs, data models and frontend structure on SaaS platforms, admin dashboards, booking, e-commerce, real estate and healthcare apps.',
+        'Designed MongoDB schemas, indexes and aggregation pipelines to keep queries fast as data grew.',
+        'Designed and secured REST APIs with Node.js and Express.js, including JWT authentication and role-based access control.',
+        'Containerized applications with Docker, set up CI/CD pipelines, integrated Stripe payments and built AI features such as chatbot builders.',
       ],
     },
     {
-      company: 'Code Minimalist Technologies',
-      role: 'Full-Stack Developer (React & Node.js)',
-      period: '06/2022 - 11/2023',
+      company: 'Code Hub Systems',
+      summary: 'Built IReport, a multi-tenant blog app, and an AI chat app on top of it.',
+      role: 'Frontend Developer',
+      period: 'Aug 2023 - Jul 2024',
       location: 'Islamabad, PAK',
       achievements: [
-        "Built 'Photo ID', a comprehensive real estate web app for property showcasing.",
-        'Created NCR Dashboard with bulk user import and interactive visualizations.',
-        'Developed an enterprise-level drag-and-drop Workflow Builder similar to WordPress.',
+        'Developed IReport, a multi-tenant blog application for efficient content management, using TypeScript and Material-UI.',
+        'Built an AI Chat application that retrieves blog content and generates responses in multiple formats.',
+        'Designed the Sphere management system to streamline internal organizational processes.',
       ],
     },
     {
-      company: 'Simplicity Technologies',
-      role: 'Junior React Developer',
-      period: '06/2021 - 06/2022',
+      company: 'AlphaSquad',
+      summary: 'Built the NCR Dashboard, NCR Training Portal and NCR Workflow Builder with React and Next.js.',
+      role: 'Frontend Developer',
+      period: 'May 2022 - Jul 2023',
       location: 'Islamabad, PAK',
       achievements: [
-        'Developed a dynamic table listing for the Employee Management System, enabling efficient browsing and sorting of employee records.',
+        'Built the NCR Dashboard, NCR Training Portal and NCR Workflow Builder.',
+        'Developed and maintained responsive frontend features with React.js, Next.js and JavaScript.',
       ],
     },
     {
-      company: 'Softoo Technologies',
-      role: 'Backend Developer (Node.js, AWS)',
-      period: '09/2020 - 02/2021',
+      company: 'Excellence Delivered (ExD) - Techlift Government Program',
+      summary: 'Taught the MERN stack in hands-on sessions and mentored students.',
+      role: 'MERN Stack Instructor (Part-time)',
+      period: 'Apr 2023 - May 2023',
       location: 'Islamabad, PAK',
       achievements: [
-        'Developed a Slack Bot Attendance System within 3 months, leveraging AWS Lambda and API Gateway to automate attendance tracking and improve efficiency.',
+        'Taught MongoDB, Express.js, React.js and Node.js through hands-on sessions for aspiring web developers.',
+        'Mentored students on problem solving and building complete full-stack projects.',
+      ],
+    },
+    {
+      company: 'STech.ai',
+      summary: 'Built sortable data tables for an employee management system.',
+      role: 'Frontend Developer',
+      period: 'Apr 2021 - Jun 2022',
+      location: 'Islamabad, PAK',
+      achievements: [
+        'Built dynamic data tables with sorting for an Employee Management System, making employee records faster to browse and find.',
+        'Worked with cross-functional teams to integrate frontend components with backend services.',
+      ],
+    },
+    {
+      company: 'SOFTOO',
+      summary: 'Built a Slack attendance bot with Node.js, AWS Lambda and MongoDB.',
+      role: 'Node.js Developer Intern',
+      period: 'Aug 2020 - Jan 2021',
+      location: 'Remote',
+      achievements: [
+        'Developed a Slack bot attendance system using Node.js, AWS Lambda, API Gateway and MongoDB.',
+        'Implemented check-in/check-out, attendance history and customizable reminder notifications for team members.',
       ],
     },
   ],
   projects: [
     {
-      name: 'Botsmith',
-      category: 'AI / No-Code',
-      icon: 'Cpu',
-      description:
-        'A no-code AI Chatbot Builder where anyone can create, customize, and publish a branded AI support bot in minutes. Start from ready-made templates (Support, Sales, HR) or a blank bot, design its personality with a system prompt, tone and creativity (temperature) controls, and build a knowledge base by uploading documents that get chunked & embedded (a simulated RAG pipeline). Chat replies stream in word-by-word like a real LLM. Brand every pixel   custom colors, avatar, launcher icon and per-bot light/dark themes   then share via a public chat link, iframe, or copy-paste widget snippet. Includes analytics & transcripts (conversations, resolution rate, top questions) and a confetti "You\'re live!" celebration on publish. The AI is simulated on the frontend for the demo but is architected to plug straight into a real RAG backend.',
-      tags: [
-        'Next.js 16',
-        'React 19',
-        'TypeScript',
-        'Tailwind v4',
-        'Zustand',
-        'Framer Motion',
-        'Recharts',
-        'AI Chatbot',
-        'No-Code',
+      name: 'echo9.ai',
+      slug: 'echo9',
+      category: 'AI Dubbing · Production (Veyn AI)',
+      company: 'Veyn AI',
+      role: 'Senior Software Engineer',
+      dates: 'Aug 2024 – Present',
+      // Case-study fields (all optional). Taken from the Veyn AI role in the CV.
+      highlights: [
+        {
+          title: 'Millisecond-precise sync',
+          text: 'Dubbed audio and subtitles stay aligned with the source video.',
+        },
+        {
+          title: 'Culturally accurate translation',
+          text: 'Idiom-aware translation with tone and humor adaptation, built into the dubbing workflow.',
+        },
+        {
+          title: 'Frame-level control',
+          text: 'Subtitle and dubbing edits down to the individual frame.',
+        },
       ],
-      link: 'https://ai-chatbot-builder-three.vercel.app/',
+      icon: 'Zap',
+      description:
+        'An advanced AI voice and dubbing platform with millisecond-precise voice synthesis, frame-level subtitle and dubbing control, and tone/humor adaptation for natural, culturally accurate multilingual content.',
+      tags: [
+        'Next.js',
+        'React',
+        'TypeScript',
+        'Tailwind CSS',
+        'AI Voice',
+        'Dubbing',
+      ],
+      link: 'https://app.echo9.ai/sign-in?redirectUrl=/project',
       images: [
-        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882710/CHT2_in71hz.png',
-        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882711/CHT6_kssful.png',
-        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882711/CHT4_bm33bx.png',
-        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882711/CHT3_kxvjio.png',
-        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882711/CHT5_x1dtld.png',
-        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882711/CHT7_udajxm.png',
-        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882711/CHT8_cvmwm0.png',
-        'https://res.cloudinary.com/chat-app-work/image/upload/v1788882711/CHT_p9w8l9.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/fl_preserve_transparency/v1765285132/echo91_qwpgg4.jpg?_s=public-apps',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1765285131/echo2_x4bsda.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1765285132/echo3_x02lap.png',
       ],
       videos: [
-        'https://res.cloudinary.com/chat-app-work/video/upload/v1788882729/video-56315783-a6ef8ae8a0b36373eb5d865009fa6883_ylcboo.mp4',
+        'https://res.cloudinary.com/chat-app-work/video/upload/v1765285059/Echo9.ai___AI_Dubbing_Subtitle_Studio_vipqyc.mp4',
       ],
     },
     {
       name: 'Rent A Property',
+      slug: 'rent-a-property',
       category: 'Real Estate',
+      summary:
+        'A real estate marketplace on a MERN backend, with map-based search, dashboards for home seekers, agents and admins, and built-in mortgage and rent-vs-buy calculators.',
+      highlights: [
+        {
+          title: 'Map-based search',
+          text: 'Filter buy, rent and commercial listings on a live map.',
+        },
+        {
+          title: 'Role-based dashboards',
+          text: 'Agents manage listings, leads and transactions; admins oversee the platform.',
+        },
+        {
+          title: 'Built-in tools',
+          text: 'Mortgage, rent-vs-buy and commute calculators, plus saved-search alerts.',
+        },
+      ],
       icon: 'Monitor',
       description:
-        'A full Property Finder-style real estate platform with a MERN backend. Map-based property search & filters (buy/rent/commercial), community & developer profile pages with reviews, off-plan/new project listings, and role-based accounts (home seekers, agents, admins) each with a tailored dashboard. Agents manage listings, leads, transactions and saved-search alerts; admins oversee the platform. Includes built-in tools   mortgage calculator, rent-vs-buy calculator, and commute estimator   plus saved favorites, market history, a blog for SEO, and secure auth with email verification & password reset.',
+        'A full-featured real estate marketplace with a MERN backend. Map-based property search & filters (buy/rent/commercial), community & developer profile pages with reviews, off-plan/new project listings, and role-based accounts (home seekers, agents, admins) each with a tailored dashboard. Agents manage listings, leads, transactions and saved-search alerts; admins oversee the platform. Includes built-in tools: mortgage calculator, rent-vs-buy calculator, and commute estimator, plus saved favorites, market history, a blog for SEO, and secure auth with email verification & password reset.',
       tags: [
         'Next.js 16',
         'React 19',
@@ -279,7 +346,7 @@ export const PORTFOLIO_DATA = {
       category: 'Company Website',
       icon: 'Monitor',
       description:
-        'A modern, content-driven website for a luxury beauty & hair salon. A polished, fully responsive homepage showcase with an immersive 3D animated hero (floating orbs & mouse parallax), interactive 3D tilt service cards, animated stat counters, an auto-advancing testimonials carousel, an editorial gallery mosaic, and a light/dark luxury theme. Fully accessible and SEO-ready (sitemap, robots, JSON-LD), statically exported to deploy anywhere   100% frontend with content powered by a single JSON file.',
+        'A modern, content-driven website for a luxury beauty & hair salon. A polished, fully responsive homepage showcase with an immersive 3D animated hero (floating orbs & mouse parallax), interactive 3D tilt service cards, animated stat counters, an auto-advancing testimonials carousel, an editorial gallery mosaic, and a light/dark luxury theme. Fully accessible and SEO-ready (sitemap, robots, JSON-LD), statically exported to deploy anywhere, 100% frontend with content powered by a single JSON file.',
       tags: [
         'Next.js 16',
         'TypeScript',
@@ -306,7 +373,7 @@ export const PORTFOLIO_DATA = {
       category: 'Booking Platform',
       icon: 'Monitor',
       description:
-        'A full-stack, Booking.com-style appointment platform for service businesses (clinics, salons, healthcare, freelancers). Real-time availability with zero double-bookings enforced at the database level, provider search/filter/sort by rating, price & specialty, ratings & reviews on completed appointments, a full admin dashboard (providers, services, schedules, blocked dates & calendar views), light/dark mode, and automated email confirmations.',
+        'A full-stack appointment booking platform for service businesses (clinics, salons, healthcare, freelancers). Real-time availability with zero double-bookings enforced at the database level, provider search/filter/sort by rating, price & specialty, ratings & reviews on completed appointments, a full admin dashboard (providers, services, schedules, blocked dates & calendar views), light/dark mode, and automated email confirmations.',
       tags: [
         'Next.js 16',
         'React 19',
@@ -367,11 +434,11 @@ export const PORTFOLIO_DATA = {
       ],
     },
     {
-      name: 'Aurex Permium Watches',
-      category: 'Healthcare',
+      name: 'Aurex Premium Watches',
+      category: 'E-Commerce',
       icon: 'Monitor',
       description:
-        'Modern e-commerce platform built with  featuring a full storefront (catalog, cart, checkout, order tracking) and an admin dashboard (analytics, product & order management, user roles) .',
+        'A premium e-commerce store built with Next.js and Supabase: a full storefront (catalog, cart, checkout, order tracking) plus an admin dashboard with sales analytics, product & order management, and role-based access.',
       tags: [
         'Next.js',
         'React',
@@ -382,11 +449,10 @@ export const PORTFOLIO_DATA = {
         'Server Side Rendering',
         'Tailwind CSS',
       ],
-      link: 'https://e-commerce-sigma-lyart.vercel.app/checkout',
+      link: 'https://e-commerce-sigma-lyart.vercel.app/',
       images: [
         'https://res.cloudinary.com/chat-app-work/image/upload/v1765967599/ecomefront_mecccw.png',
         'https://res.cloudinary.com/chat-app-work/image/upload/v1765967607/ecomefront2_nbj5ps.png',
-        'https://res.cloudinary.com/chat-app-work/image/upload/v1765967589/ecomefront3_bifbrf.png',
         'https://res.cloudinary.com/chat-app-work/image/upload/v1765967589/ecomefront3_bifbrf.png',
         'https://res.cloudinary.com/chat-app-work/image/upload/v1765967610/ecommerdashbaord_cdbrjb.png',
         'https://res.cloudinary.com/chat-app-work/image/upload/v1765967565/ecommerdashbaord2_acjwsz.png',
@@ -426,7 +492,7 @@ export const PORTFOLIO_DATA = {
       category: 'POS',
       icon: 'Monitor',
       description:
-        'A web based inventory management system designed to help small and medium businesses get real-time visibility into their stock and operations. With IMS Inventory Online.',
+        'A web-based inventory & point-of-sale system that gives small and medium businesses real-time visibility into stock, sales and operations: product & supplier management, low-stock alerts, purchase orders, and sales reports.',
       tags: [
         'Next.js',
         'React',
@@ -449,35 +515,11 @@ export const PORTFOLIO_DATA = {
       ],
     },
     {
-      name: 'Echo9.ai Voice Editor',
-      category: 'AI / Multimedia',
-      icon: 'Zap',
-      description:
-        'An advanced AI voice and dubbing platform with millisecond-precise voice synthesis, frame-level subtitle and dubbing control, and tone/humor adaptation for natural, culturally accurate multilingual content.',
-      tags: [
-        'Next.js',
-        'React',
-        'TypeScript',
-        'Tailwind CSS',
-        'AI Voice',
-        'Dubbing',
-      ],
-      link: 'https://app.echo9.ai/sign-in?redirectUrl=/project',
-      images: [
-        'https://res.cloudinary.com/chat-app-work/image/upload/fl_preserve_transparency/v1765285132/echo91_qwpgg4.jpg?_s=public-apps',
-        'https://res.cloudinary.com/chat-app-work/image/upload/v1765285131/echo2_x4bsda.png',
-        'https://res.cloudinary.com/chat-app-work/image/upload/v1765285132/echo3_x02lap.png',
-      ],
-      videos: [
-        'https://res.cloudinary.com/chat-app-work/video/upload/v1765285059/Echo9.ai___AI_Dubbing_Subtitle_Studio_vipqyc.mp4',
-      ],
-    },
-    {
       name: 'Sales Dashboard',
       category: 'SaaS Dashboard',
       icon: 'Monitor',
       description:
-        '🚀 Real-time sales dashboards: Track revenue vs targets, forecast scenarios, and identify trends—driving 15-25% revenue growth. Segment customers by CLV, predict churn risks, optimize products—reducing ',
+        'A real-time sales analytics dashboard: track revenue against targets, forecast scenarios and spot trends, segment customers by lifetime value, flag churn risks, and see which products drive growth, all in one clean, responsive interface.',
       tags: ['Next.js 15', 'TypeScript', 'Shadcn UI', 'Tailwind v4'],
       link: 'https://sales-dashboard-seven-sandy.vercel.app/sales-dashboard/overview',
       images: [
@@ -528,21 +570,10 @@ export const PORTFOLIO_DATA = {
       tags: ['Next.js', 'OpenAI', 'Serverless'],
       images: [
         'https://res.cloudinary.com/chat-app-work/image/upload/v1765298614/irchat3_ti7k09.png',
-        'https://res.cloudinary.com/chat-app-work/image/upload/v1765298614/irchat3_ti7k09.png',
         'https://res.cloudinary.com/chat-app-work/image/upload/v1765298610/irchat_dg2wlr.png',
         'https://res.cloudinary.com/chat-app-work/image/upload/v1765298612/irchat4_zx1kch.png',
       ],
       videos: ['https://www.loom.com/embed/b7a1aa04bd1c4bc0b09c26a6c3d942fe'],
-    },
-    {
-      name: 'NCR Workflow Builder',
-      category: 'Enterprise',
-      icon: 'Layers',
-      description:
-        'An enterprise-level drag-and-drop platform for customizing and automating complex business workflows.',
-      tags: ['Drag & Drop', 'Automation', 'TypeScript'],
-      images: [],
-      videos: [],
     },
     {
       name: 'IReport Blog App',
@@ -591,16 +622,6 @@ export const PORTFOLIO_DATA = {
         'https://res.cloudinary.com/chat-app-work/video/upload/v1767617525/CodeVista_Studio_-_Modern_Software_Development_Agency_eyv4yd.mp4',
       ],
     },
-    {
-      name: 'PTCL Audio Portal',
-      category: 'Enterprise',
-      icon: 'Monitor',
-      description:
-        'Led development for this audio portal, integrating complex features to enhance operational efficiency and user engagement.',
-      tags: ['React', 'Audio', 'Portal'],
-      images: [],
-      videos: [],
-    },
   ],
   /*
    * Real client reviews. Quotes are verbatim.
@@ -609,7 +630,7 @@ export const PORTFOLIO_DATA = {
    *
    * `badges` are the "Endorsed by client" skill tags Upwork shows on a job.
    * The first Upwork quote is truncated on the public profile behind a
-   * "See more" link   open the full review and paste the complete text here.
+   * "See more" link; open the full review and paste the complete text here.
    */
   testimonials: [
     {
@@ -639,21 +660,21 @@ export const PORTFOLIO_DATA = {
       badges: ['Committed to Quality'],
     },
     {
+      quote: 'Amazing like always, always a pleasure to work with.',
+      name: 'jamesogunsanwo',
+      role: 'United Kingdom',
+      rating: 5,
+      project: 'Ongoing collaboration',
+      source: 'Fiverr',
+      badges: [],
+    },
+    {
       quote:
         'He works really fast and does a good job. He was able to help me when I run into some trouble. I will work again with him :D',
       name: 'claudiagodo',
       role: 'Chile',
       rating: 5,
       project: 'Coding Lessons',
-      source: 'Fiverr',
-      badges: [],
-    },
-    {
-      quote: 'Amazing like always, always a pleasure to work with.',
-      name: 'jamesogunsanwo',
-      role: 'United Kingdom',
-      rating: 5,
-      project: 'Ongoing collaboration',
       source: 'Fiverr',
       badges: [],
     },
@@ -689,7 +710,7 @@ export const PORTFOLIO_DATA = {
     formspreeId: '',
     heading: 'Tell me what you are building',
     description:
-      "Share a few details and I'll reply with how I'd approach it, a rough timeline, and a ballpark cost   usually within a few hours. No obligation.",
+      "Share a few details and I'll reply with how I'd approach it, a rough timeline, and a ballpark cost, usually within a few hours. No obligation.",
     budgetOptions: [
       'Not sure yet',
       'Under $1,000',
@@ -701,7 +722,7 @@ export const PORTFOLIO_DATA = {
   },
   leaveReview: {
     /*
-     * Reviews submitted here are emailed to you for approval   they are NOT
+     * Reviews submitted here are emailed to you for approval; they are NOT
      * published automatically. Publishing straight to the page would let
      * anyone post anything under your name.
      *
@@ -711,7 +732,7 @@ export const PORTFOLIO_DATA = {
     formspreeId: '',
     heading: 'Worked with me before?',
     description:
-      'If we have worked together, a short review means a lot   and helps the next client know what to expect. I read every one before it goes on the site.',
+      'If we have worked together, a short review means a lot and helps the next client know what to expect. I read every one before it goes on the site.',
     ratingLabels: [
       'Poor',
       'Fair',
