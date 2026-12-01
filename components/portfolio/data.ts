@@ -260,6 +260,52 @@ export const PORTFOLIO_DATA = {
       ],
     },
     {
+      name: 'RenewPal',
+      slug: 'renewpal',
+      category: 'Gym Membership & Fees · SaaS',
+      summary:
+        'Membership and fee software for a gym in Pakistan that replaces the paper register: it tracks when each fee runs out, shows who owes money, checks members in, makes receipts and sends WhatsApp reminders.',
+      problem:
+        'Most small gyms track fees in a notebook or a spreadsheet. Fees run out without anyone noticing, members keep training without paying, cash goes missing between shifts, and chasing people one by one on WhatsApp takes hours.',
+      highlights: [
+        {
+          title: 'Automatic member status',
+          text: 'Active, expiring, grace and expired are worked out from each end date in Pakistan time, with grace days set by the owner. Nobody marks anyone expired by hand.',
+        },
+        {
+          title: 'Dues and WhatsApp reminders',
+          text: 'One screen shows total dues, expired members and part-payments, with reminders in Roman Urdu, English or Urdu that open in the staff member’s own WhatsApp.',
+        },
+        {
+          title: 'Front desk and owner roles',
+          text: 'Door check-in, receipts, a void log and a “trained without paying” list, with the owner ticking exactly what each front-desk staff member can do.',
+        },
+      ],
+      icon: 'Monitor',
+      description:
+        'RenewPal is membership and fee software for one gym in Pakistan, built to replace the paper register. It knows when each member’s fee runs out, shows who owes money, checks members in at the door, makes receipts and sends WhatsApp reminders in Roman Urdu, English or Urdu. A Today dashboard shows money collected, expired members, dues this week and check-ins, plus members who trained without paying and a void log of cancelled payments. One owner signs in with email and any number of front-desk staff sign in with a username, each with permissions the owner chooses. Amounts are in PKR, members import and export through Excel, and it works on a phone at the front desk, a tablet on the counter or the gym’s PC, and installs like an app.',
+      tags: [
+        'Next.js',
+        'React',
+        'TypeScript',
+        'MongoDB Atlas',
+        'Cloudinary',
+        'WhatsApp',
+        'PWA',
+        'RBAC',
+      ],
+      link: 'https://gym-software-peach.vercel.app/',
+      images: [
+        'https://res.cloudinary.com/chat-app-work/video/upload/so_18p,c_crop,w_1.0,h_0.853,y_0.072/v1796146463/video-58829786-2afcb1ee6a740e9f1276ffd5b66a4f98_czmvym.jpg',
+        'https://res.cloudinary.com/chat-app-work/video/upload/so_8p,c_crop,w_1.0,h_0.853,y_0.072/v1796146463/video-58829786-2afcb1ee6a740e9f1276ffd5b66a4f98_czmvym.jpg',
+        'https://res.cloudinary.com/chat-app-work/video/upload/so_55p,c_crop,w_1.0,h_0.853,y_0.072/v1796146463/video-58829786-2afcb1ee6a740e9f1276ffd5b66a4f98_czmvym.jpg',
+        'https://res.cloudinary.com/chat-app-work/video/upload/so_80p,c_crop,w_1.0,h_0.853,y_0.072/v1796146463/video-58829786-2afcb1ee6a740e9f1276ffd5b66a4f98_czmvym.jpg',
+      ],
+      videos: [
+        'https://res.cloudinary.com/chat-app-work/video/upload/v1796146463/video-58829786-2afcb1ee6a740e9f1276ffd5b66a4f98_czmvym.mp4',
+      ],
+    },
+    {
       name: 'Rent A Property',
       slug: 'rent-a-property',
       category: 'Real Estate',
@@ -308,6 +354,53 @@ export const PORTFOLIO_DATA = {
       ],
       videos: [
         'https://res.cloudinary.com/chat-app-work/video/upload/v1782817343/rent_vue6ap.mp4',
+      ],
+    },
+    {
+      name: 'Furniture Italia UK',
+      slug: 'furniture-italia',
+      category: 'Retail Showroom · Client Website',
+      summary:
+        'A showroom catalogue and enquiry site for an Italian-style furniture retailer with two London stores. No online checkout: every page drives shoppers to WhatsApp, a call, a store reservation or a visit.',
+      problem:
+        'Furniture Italia UK sells from two London showrooms, Wood Green and Lewisham, and wanted a site that shows off the range and turns browsers into store visits and enquiries rather than taking payments online.',
+      highlights: [
+        {
+          title: 'Catalogue built for enquiries',
+          text: 'Collections, category pages with colour, size and sort filters, and product pages with WhatsApp, call and reserve-in-store actions on every piece.',
+        },
+        {
+          title: 'Reserve in store',
+          text: 'A reservation form lets shoppers hold a piece at their chosen showroom and pick a visit date, with nothing to pay online.',
+        },
+        {
+          title: 'Sale and showroom pages',
+          text: 'A Black Friday offers page with was/now pricing and savings badges, plus store pages with addresses, opening hours, directions and click-to-call.',
+        },
+      ],
+      icon: 'Monitor',
+      description:
+        'A showroom-style catalogue and enquiry website for Furniture Italia UK, an Italian-style furniture shop with two London stores (Wood Green and Lewisham). It does not take payments online: its job is to show off the range and get people to message on WhatsApp, call, reserve a piece or visit a store. Includes a video hero with seasonal sale banner, shop-by-room and shop-by-colour sections, collection and category pages with colour, size and sort filters, product pages with colour options, specifications and a reserve-in-store form, a sale page with was/now pricing, store pages with hours and directions, customer reviews, buying guides and a newsletter sign-up.',
+      tags: [
+        'Next.js',
+        'React',
+        'Tailwind CSS',
+        'WhatsApp Integration',
+        'Responsive Design',
+        'SEO',
+      ],
+      link: 'https://furniture-woad-nine.vercel.app/',
+      images: [
+        '/projects/furniture-italia/hero.webp',
+        '/projects/furniture-italia/home.webp',
+        '/projects/furniture-italia/collections.webp',
+        '/projects/furniture-italia/category.webp',
+        '/projects/furniture-italia/product.webp',
+        '/projects/furniture-italia/sale.webp',
+        '/projects/furniture-italia/stores.webp',
+      ],
+      videos: [
+        'https://res.cloudinary.com/chat-app-work/video/upload/v1796146911/video-58830129-2ef473221d052fe15432c33b7a4a5caa_jawxig.mp4',
       ],
     },
     {
