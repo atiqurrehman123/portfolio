@@ -306,6 +306,150 @@ export const PORTFOLIO_DATA = {
       ],
     },
     {
+      name: 'GYM X',
+      slug: 'gym-x',
+      category: 'Gym Website · Client Website',
+      summary:
+        'A fast, mobile-friendly website for GYM X, a fully air-conditioned gym in Gulshan-e-Iqbal, Karachi, built to turn visitors into members, with every button opening WhatsApp so they can contact the gym in one tap.',
+      problem:
+        "The gym needed visitors to find its real photos, fees and timings in one place and contact it straight away, and the owner needed to keep prices, timings and offers up to date without touching code.",
+      highlights: [
+        {
+          title: 'WhatsApp on every button',
+          text: 'Each button opens WhatsApp with a ready-made message for its purpose: free visit, plan enquiry, trainer session, ladies’ timings and more.',
+        },
+        {
+          title: 'Live open/closed status',
+          text: 'A timeline in Karachi time shows whether the gym is open now and which session is running (morning, ladies-only, evening), plus Ramadan timings.',
+        },
+        {
+          title: 'Owner edits without code',
+          text: 'Prices, timings, menu, colours, sections and WhatsApp messages live in JSON settings files that are checked at build time, so a mistake is caught before it goes live.',
+        },
+      ],
+      icon: 'Monitor',
+      description:
+        'A fast, mobile-friendly website for GYM X, a fully air-conditioned gym in Gulshan-e-Iqbal, Karachi. It puts the gym’s real photos, fees and timings in one place, and every button opens WhatsApp with a ready-made message. It shows six membership plans from Rs 2,500 to Rs 15,000 plus the registration fee and other services, a live open/closed timeline in Karachi time with Ramadan timings, a tour video that plays when it comes into view, member transformations, Facebook reviews, a coach profile, nutrition tips and a BMI calculator. All content lives in JSON settings files validated with Zod at build time, so the owner can change prices, timings, colours and sections, or hide and reorder sections, by editing one line. Most of the site is rendered on the server and ships no JavaScript; only the slider, gallery, live timetable, video and BMI calculator run in the browser. It is SEO-ready for local searches like "gym in Gulshan-e-Iqbal", with Google business data, and tested on screens from 320 px to 2560 px.',
+      tags: [
+        'Next.js 16',
+        'React 19',
+        'TypeScript',
+        'Tailwind CSS v4',
+        'Zod',
+        'WhatsApp Integration',
+        'SEO',
+        'Responsive Design',
+      ],
+      link: 'https://gym-website-x.vercel.app/',
+      images: [
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796204123/GYM_X___Fully_Air-Conditioned_Gym_in_Gulshan-e-Iqbal_Karachi_kjehhk.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796204263/gym2_xhsqak.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796204265/gym3_jjszuw.png',
+      ],
+      videos: [
+        'https://awevideo.s3.amazonaws.com/video-58848872-2f40b6bad45df231aa9ec6934a61e6cc.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJSCJQ2NM3XLFPVKA%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T093052Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=97173102829a1c0a28281d6426341cc18ea62db91a3b0d72cfc1c656854207ff',
+      ],
+    },
+    {
+      name: 'Northline Motors',
+      slug: 'northline-motors',
+      category: 'Car Dealership · Client Website',
+      summary:
+        'A premium website for a pre-owned performance, luxury and electric car dealer, built around one goal: turning visitors into test-drive bookings and inquiries.',
+      problem:
+        'A dealer selling high-value cars needs buyers to trust the stock and get in touch fast. Generic dealer templates bury the car behind clutter and send inquiries into a void.',
+      highlights: [
+        {
+          title: 'Built to book test drives',
+          text: 'A sticky header call to action, a sticky mobile bar (test drive, WhatsApp, call) and car-specific links that prefill the inquiry form with the vehicle and request type.',
+        },
+        {
+          title: 'Filterable inventory',
+          text: 'Inventory filters by body style, with a static detail page per car, a photo gallery, a payment calculator and WhatsApp messages prefilled with the car name and stock number.',
+        },
+        {
+          title: 'Inquiries that really arrive',
+          text: 'The form is validated with React Hook Form and Zod, delivered by email through Resend or to a CRM webhook, and protected by a honeypot field and a per-IP rate limit.',
+        },
+      ],
+      icon: 'Monitor',
+      description:
+        'Northline Motors is a premium website for a pre-owned performance, luxury and electric car dealer, built around turning visitors into test-drive bookings and inquiries. It has a filterable inventory with a static page per car, a photo gallery, a payment calculator on every vehicle, and inquiry links that prefill the form with the car and the request type. A sticky header call to action and a sticky mobile bar keep test drive, WhatsApp and call one tap away. Inquiries go out by email through Resend or to a CRM webhook, with a honeypot field and a per-IP rate limit against spam. A live "showroom open / closed" indicator follows the dealer\'s hours and time zone, and JSON-LD for AutoDealer, FAQPage and Car helps search engines. The design uses a midnight-navy palette with a champagne accent and Archivo\'s width axis for expanded display type, with one orchestrated hero moment (the car slides in as light sweeps across the paint) and motion that respects reduced-motion settings. Stock, services, FAQ and contact details all live in plain data files, so adding a car means adding one object.',
+      tags: [
+        'Next.js 16',
+        'React 19',
+        'TypeScript',
+        'Tailwind CSS v4',
+        'shadcn/ui',
+        'Motion',
+        'React Hook Form',
+        'Zod',
+        'Resend',
+      ],
+      link: 'https://northline-eta-five.vercel.app/',
+      images: [
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796206489/car1_n3zjia.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796206489/car3_fjwvdo.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796206485/car4_yfteai.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796206486/car5_mhran9.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796206486/car7_hxi7wx.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796206486/car6_thoxin.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796206487/car2_ndfvn3.png',
+      ],
+      videos: [
+        'https://res.cloudinary.com/chat-app-work/video/upload/v1796205087/video-58849520-8bb2d636f942350bcdff31ffe7336eab_xkycce.mp4',
+      ],
+    },
+    {
+      name: 'EduManage',
+      slug: 'edumanage',
+      category: 'School Management · Multi-tenant SaaS',
+      summary:
+        'Web software for running a school, academy or tuition center: students, classes, attendance, fees, exams and a parent portal, with many schools on one installation and each seeing only its own data.',
+      problem:
+        'Small schools and tuition centers run admissions, attendance, fees and results across registers and spreadsheets. Fees slip, vouchers are written by hand, and parents have to call to ask how their child is doing.',
+      highlights: [
+        {
+          title: 'Fees, vouchers and receipts',
+          text: 'Generate monthly fees, record full or partial payments, and print receipts and three-copy bank vouchers with arrears and late fees. Totals are always recalculated from the recorded payments.',
+        },
+        {
+          title: 'Exams and report cards',
+          text: 'Marks go into a spreadsheet-style grid, grades come from an editable scale, and the system works out pass/fail, class positions, result sheets and printable report cards.',
+        },
+        {
+          title: 'Many schools, strictly separated',
+          text: 'Every record is tagged with its school and every query is limited to the signed-in user’s school and role, with Admin, Teacher, Accountant and read-only Parent access checked on the server.',
+        },
+      ],
+      icon: 'Monitor',
+      description:
+        'EduManage is web software for running a school, academy or tuition center. Many schools share one installation and each only ever sees its own data. A dashboard shows students, teachers, classes, today’s attendance and pending fees, with charts for admissions and fee collection. Students can be added one by one, with automatic admission numbers, photo upload and a profile with attendance, fee and academic history, or bulk-imported by pasting from Excel or Google Sheets or uploading a CSV, with columns matched automatically and errors shown in a preview before saving. It handles classes and sections with capacity limits and class teachers, attendance (Present, Absent, Late or Leave, with one-click "mark everyone present"), monthly fees with partial payments, receipts and bank vouchers, and exams with a marks grid, grade scale, positions and report cards. Reports for admissions, attendance, fees and teachers are printable and export to CSV. Parents sign in with their phone number or email to see their children’s attendance, fees, vouchers and published results. Schools start on a 30-day trial and move to Starter, Growth or Pro plans priced per student, managed from a platform console. Passwords are hashed with scrypt, sessions live in an httpOnly cookie, and every change is validated again with Zod on the server.',
+      tags: [
+        'Next.js 16',
+        'React 19',
+        'TypeScript',
+        'MongoDB',
+        'Tailwind CSS',
+        'React Hook Form',
+        'Zod',
+        'Recharts',
+        'Multi-tenant',
+        'RBAC',
+      ],
+      link: 'https://student-managment-system-alpha-roan.vercel.app/',
+      images: [
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796209229/school5_ajw46l.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796209230/school6_ltpcap.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796209231/school7_f0sdni.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796209233/school9_xcd0mv.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796209226/school1_uasx3l.png',
+      ],
+      videos: [
+        'https://res.cloudinary.com/chat-app-work/video/upload/v1796208048/video-58851074-05078abdf89062c0d457ad46db44d5bc_emg1bp.mp4',
+      ],
+    },
+    {
       name: 'Rent A Property',
       slug: 'rent-a-property',
       category: 'Real Estate',
@@ -391,13 +535,10 @@ export const PORTFOLIO_DATA = {
       ],
       link: 'https://furniture-woad-nine.vercel.app/',
       images: [
-        '/projects/furniture-italia/hero.webp',
-        '/projects/furniture-italia/home.webp',
-        '/projects/furniture-italia/collections.webp',
-        '/projects/furniture-italia/category.webp',
-        '/projects/furniture-italia/product.webp',
-        '/projects/furniture-italia/sale.webp',
-        '/projects/furniture-italia/stores.webp',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796204503/furniture3_xp3qws.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796204503/furniture1_cpcoza.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796204502/furniture4_u2dpji.png',
+        'https://res.cloudinary.com/chat-app-work/image/upload/v1796204501/furniture2_q1qzds.png',
       ],
       videos: [
         'https://res.cloudinary.com/chat-app-work/video/upload/v1796146911/video-58830129-2ef473221d052fe15432c33b7a4a5caa_jawxig.mp4',

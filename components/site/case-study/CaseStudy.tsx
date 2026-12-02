@@ -151,7 +151,7 @@ export function CaseStudy({ project }: { project: Project }) {
                       src={src}
                       alt={`${project.name} screen ${n + 2}`}
                       fill
-                      sizes="(min-width: 768px) 620px, 100vw"
+                      sizes="(min-width: 768px) 1000px, 160vw"
                       className="object-cover object-top"
                     />
                   </div>

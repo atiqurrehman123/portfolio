@@ -9,7 +9,7 @@ const isCloudinary = (src: string) => src.includes('res.cloudinary.com');
  */
 export function cldImage(src: string, width: number, extra = ''): string {
   if (!isCloudinary(src) || !src.includes(UPLOAD)) return src;
-  const t = ['f_auto', 'q_auto', `w_${width}`, 'c_limit', extra]
+  const t = ['f_auto', 'q_auto:best', `w_${width}`, 'c_limit', extra]
     .filter(Boolean)
     .join(',');
   return src.replace(UPLOAD, `${UPLOAD}${t}/`);

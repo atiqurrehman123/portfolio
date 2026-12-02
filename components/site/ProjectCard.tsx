@@ -27,7 +27,7 @@ export function ProjectCard({
               src={cover}
               alt={`${project.name} screenshot`}
               fill
-              sizes="(min-width: 1360px) 620px, (min-width: 768px) 46vw, 100vw"
+              sizes="(min-width: 1360px) 1000px, (min-width: 768px) 75vw, 160vw"
               className="object-cover object-top"
             />
           </div>

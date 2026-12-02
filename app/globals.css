@@ -43,7 +43,7 @@
   --color-band-line: #2a2a28;
   --color-band-accent: #8197ff;
 
-  --font-sans: var(--font-schibsted), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-instrument), ui-serif, Georgia, serif;
   --font-mono: var(--font-plex-mono), ui-monospace, monospace;
 
@@ -110,7 +110,7 @@ body {
   line-height: 1.4;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  /* Aligned figures for dates and counts. Only here: in Schibsted Grotesk,
+  /* Aligned figures for dates and counts. Kept to labels: in some sans fonts,
      tabular-nums also widens . and , which looks broken in body text. */
   font-variant-numeric: tabular-nums;
 }
@@ -169,6 +169,39 @@ body {
 .group:hover .zoom img,
 .group:focus-visible .zoom img {
   transform: scale(1.035);
+}
+
+/* ===== Project carousel ===== */
+/* The row starts in line with .wrap and runs off the right edge. */
+.carousel {
+  --edge: max(24px, calc((100% - 1360px) / 2 + 24px));
+  padding-inline: var(--edge);
+  scroll-padding-inline: var(--edge);
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+  @media (min-width: 768px) {
+    --edge: max(48px, calc((100% - 1360px) / 2 + 48px));
+  }
+}
+
+/* Pinned mode: cards lean slightly in the direction of travel. */
+.carousel.is-pinned .carousel-card {
+  transform: skewX(var(--skew, 0deg));
+}
+
+/* Details show on hover or keyboard focus with a mouse; always on touch. */
+.project-tile .tile-info {
+  opacity: 0;
+  transition: opacity 0.4s var(--ease-editorial);
+}
+.project-tile:hover .tile-info,
+.project-tile:focus-visible .tile-info {
+  opacity: 1;
+}
+@media (hover: none) {
+  .project-tile .tile-info {
+    opacity: 1;
+  }
 }
 
 /* ===== Scroll reveal: pure CSS, zero JavaScript =====

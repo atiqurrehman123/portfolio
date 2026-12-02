@@ -43,7 +43,7 @@ export function FeaturedProject({ project }: { project: Project }) {
                     src={cover}
                     alt={`${project.name} screenshot`}
                     fill
-                    sizes="(min-width: 1360px) 840px, (min-width: 1024px) 62vw, 100vw"
+                    sizes="(min-width: 1360px) 1000px, (min-width: 1024px) 73vw, 118vw"
                     className="object-cover object-top"
                   />
                 </div>

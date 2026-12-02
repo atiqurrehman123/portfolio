@@ -4,8 +4,7 @@ import { Contact } from "@/components/site/Contact";
 import { ExperienceList } from "@/components/site/ExperienceList";
 import { FeaturedProject } from "@/components/site/FeaturedProject";
 import { Hero } from "@/components/site/Hero";
-import { ProjectCard } from "@/components/site/ProjectCard";
-import { ProjectIndex } from "@/components/site/ProjectIndex";
+import { ProjectCarousel } from "@/components/site/ProjectCarousel";
 import { Reviews } from "@/components/site/Reviews";
 import { projects } from "@/lib/projects";
 import { SITE_URL } from "@/lib/site";
@@ -28,8 +27,6 @@ const personJsonLd = {
 
 export default function Home() {
   const [featured, ...others] = projects;
-  const cards = others.slice(0, 2);
-  const indexed = others.slice(2);
 
   return (
     <main>
@@ -42,19 +39,8 @@ export default function Home() {
       {sections.projects.visible && featured && (
         <>
           <FeaturedProject project={featured} />
-          <section aria-label="More work" className="py-20 md:py-40">
-            <div className="wrap">
-              <div className="grid gap-16 md:grid-cols-2 md:gap-12 lg:gap-16">
-                {cards.map((p, i) => (
-                  <ProjectCard
-                    key={p.name}
-                    project={p}
-                    className={i === 1 ? "md:mt-28" : ""}
-                  />
-                ))}
-              </div>
-              <ProjectIndex projects={indexed} />
-            </div>
+          <section aria-label="More work" className="py-20 md:py-32">
+            <ProjectCarousel projects={others} />
           </section>
         </>
       )}
